@@ -1,0 +1,35 @@
+*{
+    margin : 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex; /* it is used for display flex */
+    align-items: center; /*it is used for center the element of the display */
+    justify-content: center;/*it is used for center the content of the element */
+    
+}
+
+.rect{
+    display: flex;
+}
+
+.shape{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    font-family: "montserrat";
+    display: flex; /* it is used for display flex */
+    align-items: center;/*it is used for center the element of the display */
+    justify-content: center;/*it is used for center the content of the element */
+    margin-top: 10px ; /*space outside the element */
+    margin-left: 10px ; 
+}
