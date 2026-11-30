@@ -15,69 +15,69 @@
             "type": "java",
             "name": "Inheritance",
             "request": "launch",
-            "mainClass": "Inheritance"
+            "mainClass": "OOPS.inheritance.Inheritance"
         },
         {
             "type": "java",
             "name": "AbstractClass",
             "request": "launch",
-            "mainClass": "AbstractClass",
+            "mainClass": "OOPS.abstraction.AbstractClass",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "Armstrong",
             "request": "launch",
-            "mainClass": "Armstrong",
+            "mainClass": "CodingQuestions.Numbers.Armstrong",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "Arrayreverse",
             "request": "launch",
-            "mainClass": "Arrayreverse",
+            "mainClass": "CodingQuestions.Arrays.Arrayreverse",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "CheckPalindrome",
             "request": "launch",
-            "mainClass": "CheckPalindrome",
+            "mainClass": "CodingQuestions.Strings.CheckPalindrome",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "DuolicateinArray",
             "request": "launch",
-            "mainClass": "DuolicateinArray",
+            "mainClass": "CodingQuestions.Arrays.DuolicateinArray",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "Duplicateremove",
             "request": "launch",
-            "mainClass": "Duplicateremove",
+            "mainClass": "CodingQuestions.Arrays.Duplicateremove",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "Factorial",
             "request": "launch",
-            "mainClass": "Factorial",
+            "mainClass": "RevisionCodes.Numbers.Factorial",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "Leftrotatebyk",
             "request": "launch",
-            "mainClass": "Leftrotatebyk",
+            "mainClass": "CodingQuestions.Arrays.Leftrotatebyk",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "MethodOverloading",
             "request": "launch",
-            "mainClass": "MethodOverloading",
+            "mainClass": "OOPS.polymorphism.MethodOverloading",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
@@ -91,35 +91,35 @@
             "type": "java",
             "name": "Palindrome",
             "request": "launch",
-            "mainClass": "Palindrome",
+            "mainClass": "JavaPractice.Month1.Strings.Palindrome",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "PalindromeNum",
             "request": "launch",
-            "mainClass": "PalindromeNum",
+            "mainClass": "JavaPractice.Month1.Numbers.PalindromeNum",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "RightRotatebyK",
             "request": "launch",
-            "mainClass": "RightRotatebyK",
+            "mainClass": "CodingQuestions.Arrays.RightRotatebyK",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "RotateArray",
             "request": "launch",
-            "mainClass": "RotateArray",
+            "mainClass": "CodingQuestions.Arrays.RotateArray",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "SecondLargest",
             "request": "launch",
-            "mainClass": "SecondLargest",
+            "mainClass": "CodingQuestions.Arrays.SecondLargest",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
@@ -133,14 +133,14 @@
             "type": "java",
             "name": "binomialcoefficient",
             "request": "launch",
-            "mainClass": "binomialcoefficient",
+            "mainClass": "RevisionCodes.Numbers.binomialcoefficient",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "chatprint",
             "request": "launch",
-            "mainClass": "chatprint",
+            "mainClass": "RevisionCodes.Patterns.chatprint",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
@@ -154,7 +154,7 @@
             "type": "java",
             "name": "compress",
             "request": "launch",
-            "mainClass": "compress",
+            "mainClass": "RevisionCodes.Strings.compress",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
@@ -175,7 +175,7 @@
             "type": "java",
             "name": "daigonalsum",
             "request": "launch",
-            "mainClass": "daigonalsum",
+            "mainClass": "RevisionCodes.Arrays.daigonalsum",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
@@ -187,51 +187,58 @@
         },
         {
             "type": "java",
-            "name": "fabinacoSeries",
+            "name": "JavaPractice Fibonacci Series",
             "request": "launch",
-            "mainClass": "fabinacoSeries",
+            "mainClass": "JavaPractice.Month1.Numbers.fabinacoSeries",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
-            "name": "factorial",
+            "name": "CodingQuestions factorial",
             "request": "launch",
-            "mainClass": "factorial",
+            "mainClass": "CodingQuestions.Numbers.factorial",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "JavaPractice factorial",
+            "request": "launch",
+            "mainClass": "JavaPractice.Month1.Numbers.factorial",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "halfPyramid",
             "request": "launch",
-            "mainClass": "halfPyramid",
+            "mainClass": "RevisionCodes.Patterns.halfPyramid",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "inverted_star",
             "request": "launch",
-            "mainClass": "inverted_star",
+            "mainClass": "RevisionCodes.Patterns.inverted_star",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "leftrotare",
             "request": "launch",
-            "mainClass": "leftrotare",
+            "mainClass": "RevisionCodes.Arrays.leftrotare",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "movezerotoend",
             "request": "launch",
-            "mainClass": "movezerotoend",
+            "mainClass": "CodingQuestions.Arrays.movezerotoend",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "optimalSolutionreverceString",
             "request": "launch",
-            "mainClass": "optimalSolutionreverceString",
+            "mainClass": "JavaPractice.Month1.Strings.optimalSolutionreverceString",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
@@ -259,21 +266,21 @@
             "type": "java",
             "name": "removeduplArray",
             "request": "launch",
-            "mainClass": "removeduplArray",
+            "mainClass": "CodingQuestions.Arrays.removeduplArray",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "reverseString",
             "request": "launch",
-            "mainClass": "reverseString",
+            "mainClass": "JavaPractice.Month1.Strings.reverseString",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "reversearray",
             "request": "launch",
-            "mainClass": "reversearray",
+            "mainClass": "CodingQuestions.Arrays.reversearray",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
@@ -287,7 +294,7 @@
             "type": "java",
             "name": "sortString",
             "request": "launch",
-            "mainClass": "sortString",
+            "mainClass": "CodingQuestions.Strings.sortString",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
@@ -308,14 +315,14 @@
             "type": "java",
             "name": "starprint",
             "request": "launch",
-            "mainClass": "starprint",
+            "mainClass": "RevisionCodes.Patterns.starprint",
             "projectName": "fullstack-ai-journey_e87ec16d"
         },
         {
             "type": "java",
             "name": "tempCodeRunnerFile",
             "request": "launch",
-            "mainClass": "tempCodeRunnerFile",
+            "mainClass": "RevisionCodes.Strings.tempCodeRunnerFile",
             "projectName": "fullstack-ai-journey_e87ec16d"
         }
     ]
