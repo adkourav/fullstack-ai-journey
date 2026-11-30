@@ -1,6 +1,11 @@
  //base class
- class animal {
+ class InheritanceAnimal {
     String color;
+
+    // constructor 
+    InheritanceAnimal (){
+        System.out.println("constructor calling from animal cls ");
+    }
 
     // function 
     void eats(){
@@ -14,7 +19,14 @@
 // drive class / subclass 
 // "extends ":- it is use to inherit the properties of base class 
 
-class Fish extends animal {
+class InheritanceFish extends InheritanceAnimal {
+
+    // InheritanceAnimal a = new InheritanceAnimal();
+
+    InheritanceFish(){
+        System.out.println("cnstructor calling fron fish cls");
+    }
+
     int fins ; 
     void swim (){
         System.out.println("Swims in water ");
@@ -26,10 +38,10 @@ class Fish extends animal {
 
 public class Inheritance{
     public static void main (String args[]){
-        Fish Shark = new Fish();
-        Shark.eats();
-        Shark.breath();
-        Shark.swim(); 
+     
+        new InheritanceFish();
+
+        
     }
 }
 

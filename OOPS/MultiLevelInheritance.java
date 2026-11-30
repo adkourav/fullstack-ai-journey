@@ -1,5 +1,5 @@
 //bace class 
-class Animal{
+class MultilevelAnimal{
     //properrtys 
     String color;
     //function 
@@ -9,7 +9,7 @@ class Animal{
 }
 // 1st Drive class 
 
-class Mammel extends Animal{
+class Mammel extends MultilevelAnimal{
     // properties 
     int legs ;
 }

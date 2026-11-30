@@ -2,25 +2,25 @@
 
 // create a abstract class 
 
-abstract class Animal {
+abstract class AbstractConstructorAnimal {
     // create a constructor
-    Animal() {
+    AbstractConstructorAnimal() {
         System.out.println("Animal constructor called ");
     }
 }
 
 // create a subclass of Animal class
 
-class Horse extends Animal {
+class AbstractConstructorHorse extends AbstractConstructorAnimal {
     // create a constructor of horse class
-    Horse() {
+    AbstractConstructorHorse() {
         System.out.println("Horse constructor called ");
     }
 }
 
 // now we create a subclass of Horse super class
 
-class Mustang extends Horse {
+class Mustang extends AbstractConstructorHorse {
     // create a constructor
     Mustang() {
         System.out.println("Mustang constructor called ");

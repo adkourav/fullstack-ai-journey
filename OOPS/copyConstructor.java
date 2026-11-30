@@ -1,16 +1,16 @@
-class Student {
+class CopyConstructorStudent {
     String name ; 
     int roll; 
 
     //parametrized constructor 
-    Student(String name , int roll ){
+    CopyConstructorStudent(String name , int roll ){
         this.name = name ; 
         this.roll = roll;
     }
 
     //copy constructor 
 
-    Student (Student s){
+    CopyConstructorStudent (CopyConstructorStudent s){
         this.name = s.name ;
         this.roll = s.roll; 
     }
@@ -19,11 +19,11 @@ class Student {
 public class copyConstructor {
     public static void main (String args[]){
         // create the first object 
-        Student s1 = new Student("Adarsh" , 101);
+        CopyConstructorStudent s1 = new CopyConstructorStudent("Adarsh" , 101);
 
         // copy data from s1 into a new object 
 
-        Student s2 = new Student(s1);
+        CopyConstructorStudent s2 = new CopyConstructorStudent(s1);
 
         System.out.println("original object :-");
         System.out.println(s1.name);

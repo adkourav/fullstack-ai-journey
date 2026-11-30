@@ -1,16 +1,16 @@
-class student {
+class ConstructorStudent {
     String name ; 
     int roll ; 
 
     // constructor 
-    student (){
+    ConstructorStudent (){
         System.out.println("constructoe is calling ");
     }
 }
 
 public class constructor{
     public static void main(String args[]){
-        student s1 = new student ();
+        ConstructorStudent s1 = new ConstructorStudent ();
         System.out.println(s1);
     }
 }

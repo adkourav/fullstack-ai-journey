@@ -1,5 +1,5 @@
 //base class 
-class Animal {
+class HierarchicalAnimal {
     String color;
     void eat(){
         System.out.println("Eating ");
@@ -12,19 +12,19 @@ class Animal {
 
 // drive classes 
 
-class Fish extends Animal{
+class HierarchicalFish extends HierarchicalAnimal{
     void swim(){
         System.out.println("Swim in Water ");
     }
 }
 
-class Mammels extends Animal{
+class Mammels extends HierarchicalAnimal{
     void walk (){
         System.out.println("Walking ");
     }
 }
 
-class Bird extends Animal{
+class Bird extends HierarchicalAnimal{
     void fly(){
         System.out.println("bird is flying ");
     }

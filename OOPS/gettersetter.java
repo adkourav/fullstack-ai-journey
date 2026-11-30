@@ -2,7 +2,7 @@
 
 public class gettersetter {
     public static void main(String args[]){
-        pen p1 = new pen();
+        GetterSetterPen p1 = new GetterSetterPen();
 
         p1.setcolor("blue");
         System.out.println(p1.getcolor());
@@ -13,7 +13,7 @@ public class gettersetter {
     
 }
 
-class pen {
+class GetterSetterPen {
     private String color ; 
     private int tip ; 
 

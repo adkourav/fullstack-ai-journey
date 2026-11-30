@@ -1,13 +1,13 @@
 // Method overriding is the example of Runtime polymorphism 
 // paarent and child class contain the same function with a different defination is called method/function overriding 
 
-class Animal{
+class OverridingAnimal{
     void eat(){
         System.out.println("eats Everything ");
     }
 }
 
-class deer extends Animal{
+class deer extends OverridingAnimal{
     @Override
     void eat(){
         System.out.println("eats gress");

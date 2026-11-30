@@ -6,7 +6,7 @@ public class leftrotare {
 
         int n = arr.length;
 
-        k = n % k;
+        k %= n;
 
         // left rotate
         reverse(arr, 0, k - 1);
@@ -39,12 +39,9 @@ public class leftrotare {
     //     rotateleft(arr , 2);
     //     System.out.println(Arrays.toString(arr));
     //     }
-}
-public static void main(String args[]) {
-
+    public static void main(String args[]) {
         int[] arr = { 1, 2, 3, 4, 5 };
-
-        // reverse(arr);
-        rotateleft(arr , 2);
+        rotateleft(arr, 2);
         System.out.println(Arrays.toString(arr));
-        }
+    }
+}

@@ -1,10 +1,10 @@
-class vehicle {
+class PracticeVehicle {
     void print(){
         System.out.println("base class(vehicle)");
     }
 }
 
-class car extends vehicle{
+class PracticeCar extends PracticeVehicle{
     void print1 (){
         System.out.println("drive class(car)");
     }
@@ -16,7 +16,7 @@ public class precticeque6 {
         // vehicle obj1 = new car();
         // obj1.print1();
         
-        vehicle obj2 = new vehicle();
+        PracticeVehicle obj2 = new PracticeVehicle();
         obj2.print();
     }
 

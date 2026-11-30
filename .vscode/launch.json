@@ -1,0 +1,322 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Inheritance",
+            "request": "launch",
+            "mainClass": "Inheritance"
+        },
+        {
+            "type": "java",
+            "name": "AbstractClass",
+            "request": "launch",
+            "mainClass": "AbstractClass",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "Armstrong",
+            "request": "launch",
+            "mainClass": "Armstrong",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "Arrayreverse",
+            "request": "launch",
+            "mainClass": "Arrayreverse",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "CheckPalindrome",
+            "request": "launch",
+            "mainClass": "CheckPalindrome",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "DuolicateinArray",
+            "request": "launch",
+            "mainClass": "DuolicateinArray",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "Duplicateremove",
+            "request": "launch",
+            "mainClass": "Duplicateremove",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "Factorial",
+            "request": "launch",
+            "mainClass": "Factorial",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "Leftrotatebyk",
+            "request": "launch",
+            "mainClass": "Leftrotatebyk",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "MethodOverloading",
+            "request": "launch",
+            "mainClass": "MethodOverloading",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "OPSolutiondiagonalsum",
+            "request": "launch",
+            "mainClass": "OPSolutiondiagonalsum",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "Palindrome",
+            "request": "launch",
+            "mainClass": "Palindrome",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "PalindromeNum",
+            "request": "launch",
+            "mainClass": "PalindromeNum",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "RightRotatebyK",
+            "request": "launch",
+            "mainClass": "RightRotatebyK",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "RotateArray",
+            "request": "launch",
+            "mainClass": "RotateArray",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "SecondLargest",
+            "request": "launch",
+            "mainClass": "SecondLargest",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "TypeofConstructor",
+            "request": "launch",
+            "mainClass": "TypeofConstructor",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "binomialcoefficient",
+            "request": "launch",
+            "mainClass": "binomialcoefficient",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "chatprint",
+            "request": "launch",
+            "mainClass": "chatprint",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "classObject",
+            "request": "launch",
+            "mainClass": "classObject",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "compress",
+            "request": "launch",
+            "mainClass": "compress",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "copyConstructor",
+            "request": "launch",
+            "mainClass": "copyConstructor",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "create2Darray",
+            "request": "launch",
+            "mainClass": "create2Darray",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "daigonalsum",
+            "request": "launch",
+            "mainClass": "daigonalsum",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "digonalsumbruteforce",
+            "request": "launch",
+            "mainClass": "digonalsumbruteforce",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "fabinacoSeries",
+            "request": "launch",
+            "mainClass": "fabinacoSeries",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "factorial",
+            "request": "launch",
+            "mainClass": "factorial",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "halfPyramid",
+            "request": "launch",
+            "mainClass": "halfPyramid",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "inverted_star",
+            "request": "launch",
+            "mainClass": "inverted_star",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "leftrotare",
+            "request": "launch",
+            "mainClass": "leftrotare",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "movezerotoend",
+            "request": "launch",
+            "mainClass": "movezerotoend",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "optimalSolutionreverceString",
+            "request": "launch",
+            "mainClass": "optimalSolutionreverceString",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "precque5",
+            "request": "launch",
+            "mainClass": "precticeque.precque5",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "precticeque10",
+            "request": "launch",
+            "mainClass": "precticeque.precticeque10",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "precticeque8",
+            "request": "launch",
+            "mainClass": "precticeque.precticeque8",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "removeduplArray",
+            "request": "launch",
+            "mainClass": "removeduplArray",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "reverseString",
+            "request": "launch",
+            "mainClass": "reverseString",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "reversearray",
+            "request": "launch",
+            "mainClass": "reversearray",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "searchElement",
+            "request": "launch",
+            "mainClass": "searchElement",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "sortString",
+            "request": "launch",
+            "mainClass": "sortString",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "spiralprint",
+            "request": "launch",
+            "mainClass": "spiralprint",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "starecasesearch",
+            "request": "launch",
+            "mainClass": "starecasesearch",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "starprint",
+            "request": "launch",
+            "mainClass": "starprint",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        },
+        {
+            "type": "java",
+            "name": "tempCodeRunnerFile",
+            "request": "launch",
+            "mainClass": "tempCodeRunnerFile",
+            "projectName": "fullstack-ai-journey_e87ec16d"
+        }
+    ]
+}
