@@ -1,4 +1,4 @@
-package OOPS.inheritance;
+// package OOPS.inheritance;
 
 //base class 
 class HierarchicalAnimal {

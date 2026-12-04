@@ -1,4 +1,3 @@
-package OOPS.inheritance;
 
  //base class
  class InheritanceAnimal {

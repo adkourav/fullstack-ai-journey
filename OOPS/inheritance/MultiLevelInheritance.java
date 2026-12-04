@@ -1,4 +1,4 @@
-package OOPS.inheritance;
+
 
 //bace class 
 class MultilevelAnimal{
